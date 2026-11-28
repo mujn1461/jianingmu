@@ -289,3 +289,15 @@ footer {
     color:#444;
   }
 }
+
+.news-item {
+  display: flex;
+  gap: 1.2em;
+  margin-bottom: 0.6em;
+}
+
+.news-date {
+  color: #777;
+  font-weight: 300;
+  white-space: nowrap;
+}
