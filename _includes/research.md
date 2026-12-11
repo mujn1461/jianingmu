@@ -3,7 +3,7 @@
   Mathis Pink, Vy A. Vo, Qinyuan Wu, **Jianing Mu**, Javier S. Turek, Uri Hasson, Kenneth A. Norman, Sebastian Michelmann, Alexander Huth, Mariya Toneva  (2026)  
   *ICML*
 
-2. [**Efficient uniform sampling explains non-uniform memory of narrative stories**](https://www.biorxiv.org/content/10.1101/2025.07.31.667952v1)  
+2. [**Efficient uniform sampling explains non-uniform memory of narrative stories**](https://www.biorxiv.org/content/10.1101/2025.07.31.667952v2)  
   **Jianing Mu**, Alison R. Preston, Alexander G. Huth (2025)  
   *bioRxiv*
 
